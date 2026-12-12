@@ -6,19 +6,22 @@ import matplotlib.pyplot as plt
 t1 = 10 # time at u1, theta_1
 t2 = 10 # time at u2, theta_2
 f_sample = 100
+model_name = 'wrist'
+muscle = 'FCU'
+jnt_dof = 'flexion'
 
 # inputs
 theta_1 = 0
 theta_2 = 15
-u1 = 0.25
-muscle = 'FCU'
-jnt_dof = 'flexion'
+u1 = 0.5
 
 #---------------------------------------------------------------------------------------------
 # initialize simulation env (wrist, FCU?)
 #---------------------------------------------------------------------------------------------
-model = osim.Model("osim_models/wrist.osim")
+model = osim.Model(f"osim_models/{model_name}.osim")
 # model.setUseVisualizer(True)
+for i in range(model.getForceSet().getSize()):
+    model.getForceSet().get(i).setAppliesForce(model.initSystem(), False)
 state = model.initSystem()
 
 # select muscle
@@ -56,6 +59,8 @@ for i in range(num_controls):
         musc_idx = i
         print(i, musc_i)
 
+act_multiplier = np.ones(num_controls) * (np.arange(num_controls) == musc_idx)
+
 #---------------------------------------------------------------------------------------------
 # get active and passive force-length curves
 #---------------------------------------------------------------------------------------------
@@ -65,17 +70,7 @@ frc_pass_list = []
 moment_arm_list = []
 grav_torques = []
 
-# Access SimbodyMatterSubsystem and the model's GravityForce component
-matter = model.getMatterSubsystem()
-gravity_force = model.getGravityForce()
 
-# Find the generalized speed (mobility) index for the target coordinate
-# (In OpenSim, generalized forces/torques are indexed by mobility/speed index)
-# mob_index = coord.getMobilizedBodyIndex()
-# coord_u_index = matter.getMobilizedBody(mob_index).getFirstUIndex(state)
-
-# pre-allocate vector for gravity forces
-gen_grav_forces = osim.Vector()
 
 # run simulation to get moment arms, force-length curves
 for th in angles:
@@ -84,23 +79,43 @@ for th in angles:
     model.realizeDynamics(state)
 
     # get force-length curves and moment arm
-    frc_act_list.append(muscle_obj.getActiveFiberForce(state)) # this is equal to F_0,i * F_l,i
+    frc_act_list.append(muscle_obj.getActiveForceLengthMultiplier(state))
     frc_pass_list.append(muscle_obj.getPassiveFiberForce(state))
     moment_arm_list.append(muscle_obj.computeMomentArm(state, coord))
 
-    # TODO: get gravitational torque (current implementation crashes)
-    # body_grav_forces = gravity_force.getBodyForces(state)
-    # matter.multiplyBySystemJacobianTranspose(state, body_grav_forces, gen_grav_forces)
-    # tau_grav_applied = gen_grav_forces.get(coord_u_index)
-    # grav_torques.append(-tau_grav_applied)
+    # TODO: get gravitational torque (current implementation just returns zero)
+    # Compute generalized forces due to gravity alone
+    matter = model.getMatterSubsystem()
+    applied_mobility_forces = osim.Vector(state.getNU(), 0.0)
+    # applied_body_forces = osim.VectorOfSpatialVec(model.getNumBodies(), osim.SpatialVec(osim.Vec3(0), osim.Vec3(0)))
+    applied_body_forces = osim.VectorOfSpatialVec()
+    known_udot = osim.Vector(state.getNU(), 0.0)
+    known_lambda = osim.Vector()
+    residual_mobility_forces = osim.Vector()
 
+    matter.calcResidualForce(state, applied_mobility_forces, applied_body_forces, known_udot, known_lambda, residual_mobility_forces)
 
+    tau_g = residual_mobility_forces.get(jnt_idx)
+
+    print(f'Wrist gravitational torque (Nm) @ {th * 180 / np.pi:.1f}deg: {tau_g}')
+    grav_torques.append(tau_g)
 
 # save values as array
-frc_act = np.array(frc_act_list)
+frc_len_act = np.array(frc_act_list)
 frc_pass = np.array(frc_pass_list)
 moment_arm = np.array(moment_arm_list)
 
-# TODO: compute A and B
-# TODO: compute u2
+# get F0 (maximum isometric force)
+f0 = muscle_obj.getMaxIsometricForce()
+
+# get change in gravitational torque
+delta_tau_g = grav_torques[1] - grav_torques[0]
+
+# compute A and B, then compute u2
+a = (moment_arm[0] * frc_len_act[0]) / (moment_arm[1] * frc_len_act[1])
+b = (moment_arm[0] * frc_pass[0] - moment_arm[1] * frc_pass[1] + delta_tau_g) / (moment_arm[1] * f0 * frc_len_act[1])
+u2 = a * u1 + b
+print(f'\nA = {a:.3f}, B = {b:.3f}')
+print(f'activation 1: {u1:.3f}, activation 2: {u2:.3f}')
+
 # TODO: run simulation and assess angle accuracy
