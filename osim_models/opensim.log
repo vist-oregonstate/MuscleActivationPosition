@@ -1,0 +1,2594 @@
+[2026-12-10 15:59:41.951] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 15:59:41.954] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-10 15:59:41.955] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-10 15:59:41.955] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-10 15:59:41.955] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-10 15:59:41.955] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-10 15:59:41.955] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-10 15:59:41.956] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-10 15:59:41.957] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-10 15:59:41.958] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-10 15:59:41.959] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-10 15:59:41.959] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-10 15:59:41.959] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-10 15:59:41.959] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 15:59:41.959] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:00:09.644] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:00:09.659] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:00:09.660] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:00:09.660] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:00:09.660] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:00:09.661] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:00:09.661] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:00:09.661] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:00:09.661] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:00:09.661] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:00:09.662] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:00:09.663] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:00:09.664] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:00:09.664] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:00:09.664] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:00:09.664] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:00:09.664] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:00:09.664] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:00:09.665] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:02:10.642] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:02:10.657] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:02:10.657] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:02:10.657] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:02:10.657] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:02:10.658] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:02:10.659] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:02:10.660] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:02:10.660] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:02:10.660] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:02:10.660] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:02:10.661] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:02:10.661] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:02:10.661] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:02:10.662] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:02:10.662] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:02:10.664] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:02:10.664] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:02:10.664] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:02:10.664] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:02:10.665] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:02:10.665] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:02:40.076] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:02:40.092] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:02:40.092] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:02:40.092] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:02:40.092] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:02:40.092] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:02:40.093] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:02:40.094] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:02:40.095] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:02:40.095] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:02:40.095] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:02:40.095] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:02:40.095] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:02:40.095] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:02:40.096] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:04:39.761] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:04:39.776] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:04:39.776] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:04:39.776] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:04:39.777] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:04:39.778] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:04:39.779] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:04:39.779] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:04:39.779] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:04:39.779] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:05:12.467] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:05:12.484] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:05:12.484] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:05:12.485] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:05:12.486] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:05:12.487] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:05:12.487] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:05:12.488] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:05:22.711] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:05:22.727] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:05:22.728] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:05:22.729] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:05:22.730] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:05:22.731] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:05:22.731] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:05:22.731] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:05:22.731] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:05:22.731] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-10 16:05:35.799] [info] Updating Model file from 20303 to latest format...
+[2026-12-10 16:05:35.814] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-10 16:05:35.814] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-10 16:05:35.815] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-10 16:05:35.816] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-10 16:05:35.817] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-10 16:05:35.817] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-10 16:05:35.818] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:38:06.521] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:38:06.536] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:38:06.537] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:38:06.537] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:38:06.538] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:38:06.539] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:38:06.540] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:38:06.541] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:38:06.541] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:38:25.330] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:38:25.346] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:38:25.347] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:38:25.348] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:38:25.349] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:38:25.349] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:38:25.349] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:39:53.555] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:39:53.576] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:39:53.576] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:39:53.577] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:39:53.578] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:39:53.578] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:39:53.578] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:39:53.578] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:39:53.578] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:39:53.579] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:39:53.579] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:39:53.580] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:39:53.580] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:39:53.581] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:39:53.581] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:39:53.581] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:39:53.581] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:39:53.581] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:39:53.582] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:39:53.583] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:39:53.583] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:39:53.584] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:40:01.581] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:40:01.598] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:40:01.598] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:40:01.598] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:40:01.599] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:40:01.600] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:40:01.601] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:40:01.601] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:40:01.601] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:40:01.601] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:45:33.535] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:45:33.551] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:45:33.551] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:45:33.551] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:45:33.552] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:45:33.553] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:45:33.554] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:45:33.554] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:45:33.554] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:45:33.554] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:45:33.554] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:45:33.554] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:45:50.297] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:45:50.313] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:45:50.314] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:45:50.315] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:45:50.316] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:45:50.317] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:45:50.317] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:45:59.876] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:45:59.893] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:45:59.893] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:45:59.893] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:45:59.893] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:45:59.893] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:45:59.894] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:45:59.895] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:45:59.896] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:45:59.896] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:45:59.896] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:48:45.815] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:48:45.832] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:48:45.832] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:48:45.832] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:48:45.832] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:48:45.832] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:48:45.833] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:48:45.834] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:48:45.835] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:48:45.835] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:51:16.788] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:51:16.804] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:51:16.805] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:51:16.806] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:51:16.807] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:51:16.808] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:51:16.808] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:51:47.341] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:51:47.358] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:51:47.358] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:51:47.358] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:51:47.358] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:51:47.358] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:51:47.359] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:51:47.360] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:51:47.361] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:51:47.361] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:51:47.362] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:52:05.119] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:52:05.137] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:52:05.138] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:52:05.139] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:52:05.140] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:52:05.141] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:52:05.141] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:52:14.841] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:52:14.858] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:52:14.858] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:52:14.858] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:52:14.859] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:52:14.860] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:52:14.861] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:52:14.861] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:52:14.862] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:52:33.584] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:52:33.600] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:52:33.601] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:52:33.602] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:52:33.603] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:52:33.604] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:52:33.604] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 11:52:45.135] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 11:52:45.152] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 11:52:45.153] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 11:52:45.153] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 11:52:45.153] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 11:52:45.153] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 11:52:45.153] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 11:52:45.154] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 11:52:45.155] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 11:52:45.156] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 11:52:45.156] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:04:32.624] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:04:32.653] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:04:32.653] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:04:32.653] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:04:32.654] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:04:32.654] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:04:32.654] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:04:32.654] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:04:32.654] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:04:32.655] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:04:32.656] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:04:32.656] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:04:32.656] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:04:32.656] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:04:32.656] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:04:32.657] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:04:32.657] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:04:32.657] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:04:32.657] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:04:32.658] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:04:32.658] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:04:32.658] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:04:32.658] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:04:32.658] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:04:32.659] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:04:32.659] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:04:32.659] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:04:32.660] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:04:44.083] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:04:44.100] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:04:44.100] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:04:44.100] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:04:44.100] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:04:44.101] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:04:44.102] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:04:44.103] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:04:44.103] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:05:06.397] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:05:06.413] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:05:06.414] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:05:06.415] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:05:06.416] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:05:06.416] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:05:06.416] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:05:24.817] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:05:24.834] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:05:24.834] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:05:24.834] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:05:24.835] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:05:24.836] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:05:24.837] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:05:24.837] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:05:24.837] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:05:24.837] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:07:05.813] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:07:05.829] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:07:05.829] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:07:05.829] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:07:05.830] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:07:05.831] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:07:05.832] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:07:05.833] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:07:05.833] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:07:37.508] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:07:37.525] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:07:37.526] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:07:37.527] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:07:37.528] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:07:37.529] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:07:37.529] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:21:15.500] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:21:15.517] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:21:15.517] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:21:15.517] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:21:15.518] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:21:15.519] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:21:15.520] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:21:15.520] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:21:51.085] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:21:51.101] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:21:51.101] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:21:51.101] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:21:51.102] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:21:51.103] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:21:51.104] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:21:51.105] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:21:51.105] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:23:56.481] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:23:56.497] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:23:56.498] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:23:56.498] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:23:56.498] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:23:56.498] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:23:56.498] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:23:56.499] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:23:56.500] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:23:56.500] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:23:56.501] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:24:07.410] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:24:07.426] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:24:07.427] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:24:07.428] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:24:07.429] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:24:07.429] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:24:07.429] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:26:25.459] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:26:25.476] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:26:25.476] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:26:25.477] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:26:25.478] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:26:25.479] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:26:25.479] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:26:25.480] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:27:05.502] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:27:05.506] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 12:27:05.506] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 12:27:05.507] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 12:27:05.508] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 12:27:05.509] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 12:27:05.509] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:27:05.509] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:28:38.157] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:28:38.173] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:28:38.174] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:28:38.175] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:28:38.176] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:28:38.177] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:28:38.178] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:28:38.178] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 12:32:40.730] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 12:32:40.748] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 12:32:40.749] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 12:32:40.750] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 12:32:40.751] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 12:32:40.752] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 12:32:40.752] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:45:59.304] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:45:59.321] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:45:59.321] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:45:59.321] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:45:59.321] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:45:59.321] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:45:59.322] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:45:59.323] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:45:59.324] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:45:59.324] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:45:59.324] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:46:30.181] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:46:30.197] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:46:30.197] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:46:30.198] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:46:30.199] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:46:30.200] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:46:30.201] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:46:30.201] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:49:13.093] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:49:13.110] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:49:13.110] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:49:13.110] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:49:13.110] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:49:13.110] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:49:13.110] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:49:13.111] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:49:13.112] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:49:13.113] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:49:13.113] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:49:13.113] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:49:13.113] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:49:13.114] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:49:13.114] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:50:02.812] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:50:02.827] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:50:02.828] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:50:02.829] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:50:02.830] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:50:02.831] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:50:02.831] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:51:23.345] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:51:23.348] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 13:51:23.349] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 13:51:23.350] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 13:51:23.351] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 13:51:23.352] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 13:51:23.352] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 13:51:23.352] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 13:51:23.352] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 13:51:23.352] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 13:51:23.352] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:51:23.352] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:52:47.962] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:52:47.965] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 13:52:47.965] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 13:52:47.966] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 13:52:47.967] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 13:52:47.968] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 13:52:47.968] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:52:47.968] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:55:39.739] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:55:39.742] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 13:55:39.742] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 13:55:39.742] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 13:55:39.743] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 13:55:39.744] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 13:55:39.744] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 13:55:39.744] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 13:55:39.744] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 13:55:39.744] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 13:55:39.747] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 13:55:39.748] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 13:55:39.748] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:55:39.749] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:56:06.495] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:56:06.498] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 13:56:06.499] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 13:56:06.500] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 13:56:06.501] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 13:56:06.501] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:56:06.501] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:56:50.633] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:56:50.650] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:56:50.650] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:56:50.651] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:56:50.652] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:56:50.653] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:56:50.654] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:56:50.654] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:56:50.654] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:56:50.654] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 13:57:02.592] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 13:57:02.612] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 13:57:02.613] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 13:57:02.613] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 13:57:02.613] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 13:57:02.613] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 13:57:02.614] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 13:57:02.615] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 13:57:02.615] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 13:57:02.615] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 13:57:02.615] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 13:57:02.615] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 13:57:02.616] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 13:57:02.616] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 13:57:02.616] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 13:57:02.616] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 13:57:02.616] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 13:57:02.617] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 13:57:02.617] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 13:57:02.617] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 13:57:02.617] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 13:57:02.617] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 13:57:02.618] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 13:57:02.618] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 13:57:02.618] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 13:57:02.618] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 13:57:02.619] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 13:57:02.619] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:34:31.706] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:34:31.722] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:34:31.722] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:34:31.723] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:34:31.724] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:34:31.725] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:34:31.725] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:34:31.725] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:34:31.726] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:34:31.738] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:34:31.739] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:34:31.739] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:34:31.739] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:34:31.739] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:34:31.740] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:34:31.740] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:34:31.740] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:34:31.740] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:34:31.740] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:34:31.741] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:35:12.070] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:35:12.086] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:35:12.087] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:35:12.088] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:35:12.089] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:35:12.089] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:35:12.090] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:47:56.814] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:47:56.830] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:47:56.831] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:47:56.832] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:47:56.833] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:47:56.834] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:47:56.835] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:47:56.835] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:47:56.835] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:47:56.835] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:47:56.835] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:47:56.836] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:48:10.989] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:48:11.006] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:48:11.006] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:48:11.006] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:48:11.006] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:48:11.006] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:48:11.006] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:48:11.007] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:48:11.008] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:48:11.009] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:48:11.009] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:48:11.009] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:48:58.983] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:48:59.000] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:48:59.000] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:48:59.001] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:48:59.002] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:48:59.003] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:48:59.004] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:48:59.004] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:48:59.004] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:49:07.974] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:49:07.990] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:49:07.991] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:49:07.992] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:49:07.993] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:49:07.994] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:49:07.994] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:49:22.546] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:49:22.562] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:49:22.562] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:49:22.563] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:49:22.563] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:49:22.563] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:49:22.563] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:49:22.563] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:49:22.564] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:49:22.565] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:49:22.566] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:49:22.566] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:49:34.794] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:49:34.810] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:49:34.811] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:49:34.812] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:49:34.813] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:49:34.814] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:49:34.814] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:49:42.170] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:49:42.209] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:49:42.210] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:49:42.210] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:49:42.210] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:49:42.210] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:49:42.211] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:49:42.212] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:49:42.213] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:49:42.213] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:50:13.779] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:50:13.799] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:50:13.800] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:50:13.801] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:50:13.801] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:50:13.802] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:50:13.802] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:50:13.802] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:50:13.803] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:50:13.804] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:50:13.804] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:50:13.804] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:50:13.804] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:50:13.805] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:50:13.806] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:50:13.806] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:50:13.806] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:50:13.806] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:50:13.806] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:50:13.807] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:50:13.807] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:50:13.807] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:50:13.808] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:50:13.808] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:50:19.290] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:50:19.306] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:50:19.307] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:50:19.308] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:50:19.309] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:50:19.309] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:50:19.310] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:50:25.384] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:50:25.400] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 15:50:25.400] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 15:50:25.400] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 15:50:25.400] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 15:50:25.400] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 15:50:25.401] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 15:50:25.402] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 15:50:25.403] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 15:50:25.403] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 15:50:25.403] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:50:25.403] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:50:49.109] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:50:49.112] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 15:50:49.113] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 15:50:49.114] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 15:50:49.115] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 15:50:49.116] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 15:50:49.116] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:50:49.116] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:51:34.734] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:51:34.738] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 15:51:34.738] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 15:51:34.739] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 15:51:34.740] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 15:51:34.741] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:51:34.741] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:56:50.741] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:56:50.744] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 15:56:50.745] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 15:56:50.746] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 15:56:50.747] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 15:56:50.747] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:56:50.747] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 15:57:45.771] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 15:57:45.775] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 15:57:45.775] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 15:57:45.776] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 15:57:45.777] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 15:57:45.778] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 15:57:45.778] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 15:57:45.778] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 15:57:45.778] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 15:57:45.778] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 15:57:45.778] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:00:51.443] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:00:51.446] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 16:00:51.446] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 16:00:51.447] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 16:00:51.448] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 16:00:51.449] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 16:00:51.449] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:00:51.449] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:02:08.096] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:02:08.099] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 16:02:08.099] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 16:02:08.100] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 16:02:08.101] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 16:02:08.102] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 16:02:08.102] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 16:02:08.102] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 16:02:08.102] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:02:08.102] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:03:47.676] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:03:47.680] [info] Loaded model arm26 from file osim_models/arm26.osim
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_ribs.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_spine.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_skull.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_jaw.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_r_clavicle.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'ground_r_scapula.vtp'.
+[2026-12-11 16:03:47.681] [warning] Couldn't find file 'arm_r_humerus.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_ulna.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_radius.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_lunate.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_scaphoid.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_pisiform.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_triquetrum.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_capitate.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_trapezium.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_trapezoid.vtp'.
+[2026-12-11 16:03:47.682] [warning] Couldn't find file 'arm_r_hamate.vtp'.
+[2026-12-11 16:03:47.683] [warning] Couldn't find file 'arm_r_1mc.vtp'.
+[2026-12-11 16:03:47.683] [warning] Couldn't find file 'arm_r_2mc.vtp'.
+[2026-12-11 16:03:47.683] [warning] Couldn't find file 'arm_r_3mc.vtp'.
+[2026-12-11 16:03:47.683] [warning] Couldn't find file 'arm_r_4mc.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_5mc.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_thumbprox.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_thumbdist.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_2proxph.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_2midph.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_2distph.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_3proxph.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_3midph.vtp'.
+[2026-12-11 16:03:47.684] [warning] Couldn't find file 'arm_r_3distph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_4proxph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_4midph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_4distph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_5proxph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_5midph.vtp'.
+[2026-12-11 16:03:47.685] [warning] Couldn't find file 'arm_r_5distph.vtp'.
+[2026-12-11 16:03:47.685] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:03:47.686] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:09:15.499] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:09:15.514] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:09:15.514] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:09:15.515] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:09:15.515] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:09:15.515] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:09:15.516] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:09:15.516] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:09:15.516] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:09:15.516] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:09:15.517] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:09:15.518] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:09:15.518] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:09:15.518] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:09:15.518] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:09:15.518] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:09:15.519] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:09:15.520] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:09:15.520] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:09:15.520] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:09:35.540] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:09:35.556] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:09:35.556] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:09:35.557] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:09:35.558] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:09:35.559] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:09:35.559] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:09:35.559] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:09:35.559] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:09:35.560] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:09:46.588] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:09:46.605] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:09:46.605] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:09:46.606] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:09:46.607] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:09:46.608] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:09:46.609] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:09:46.609] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:09:46.610] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:11:30.011] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:11:30.026] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:11:30.027] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:11:30.028] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:11:30.029] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:11:30.030] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:11:30.030] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:11:30.030] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:11:30.030] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:13:15.920] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:13:15.936] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:13:15.937] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:13:15.938] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:13:15.939] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:13:15.939] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:13:15.940] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:14:01.172] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:14:01.188] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:14:01.188] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:14:01.189] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:14:01.190] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:14:01.191] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:14:01.192] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:14:01.192] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:14:40.015] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:14:40.033] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:14:40.033] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:14:40.033] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:14:40.033] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:14:40.034] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:14:40.035] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:14:40.036] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:14:40.036] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:14:40.036] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:14:40.036] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:14:49.236] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:14:49.253] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:14:49.253] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:14:49.253] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:14:49.254] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:14:49.255] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:14:49.256] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:14:49.256] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:14:49.256] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
+[2026-12-11 16:15:03.525] [info] Updating Model file from 20303 to latest format...
+[2026-12-11 16:15:03.541] [info] Loaded model Wrist_Model from file osim_models/wrist.osim
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'humerus.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'ulna.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'radius.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'r_scaph.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'r_lun.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'r_trpzm.vtp'.
+[2026-12-11 16:15:03.542] [warning] Couldn't find file 'r_trpzd.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'r_cap.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'r_pis.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'r_triq.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'r_ham.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers1.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers2.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers3.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers4.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers8.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers6.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers7.vtp'.
+[2026-12-11 16:15:03.543] [warning] Couldn't find file 'fingers5.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers12.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers10.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers11.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers9.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers16.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers14.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers15.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers13.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers17.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers18.vtp'.
+[2026-12-11 16:15:03.544] [warning] Couldn't find file 'fingers19.vtp'.
+[2026-12-11 16:15:03.545] [info] 'ControllerSet' was renamed and is being set to 'controllerset'.
+[2026-12-11 16:15:03.546] [info] 'ComponentSet' was renamed and is being set to 'componentset'.
